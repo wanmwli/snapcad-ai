@@ -4,9 +4,9 @@
 
 ## 直接下载使用
 
-下载 `SnapCAD-AI-offline.zip`，解压后双击 `SnapCAD-AI.html` 用浏览器打开即可，免安装、离线可用（本地工程解析引擎，不需要任何 API Key）。
+点开仓库里的 `SnapCAD-AI.html`，点右上角下载按钮保存到电脑，双击用浏览器打开即可，免安装、离线可用（本地工程解析引擎，不需要任何 API Key）。
 
-也可以直接下载仓库里的 `SnapCAD-AI.html` 单文件使用。
+也可以点仓库右上角绿色 `Code` → `Download ZIP` 整包下载，解压后打开 `SnapCAD-AI.html`。
 
 ## 功能
 
